@@ -1,0 +1,6 @@
+{
+  "name": "PhishLens — Phishing URL Detection & ML Workbench",
+  "description": "End-to-end phishing URL feature extractor, comparative dataset analysis, machine learning classifier suite, and accuracy evaluation workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
